@@ -4,7 +4,7 @@ using Calculator.Core;
 
 Console.OutputEncoding = Encoding.UTF8;
 var engine = new CalculatorEngine();
-Console.WriteLine("Калькулятор. Приклад: 2 + 3 (порожній рядок - вихід)");
+Console.WriteLine("Калькулятор. Приклад: 4 * 5 (порожній рядок - вихід)");
 
 while (true)
 {
