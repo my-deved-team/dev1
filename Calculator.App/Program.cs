@@ -4,7 +4,9 @@ using Calculator.Core;
 
 Console.OutputEncoding = Encoding.UTF8;
 var engine = new CalculatorEngine();
+HEAD
 Console.WriteLine("Калькулятор. Приклад: 8 - 1 (порожній рядок - вихід)");
+conflict-demo
 
 while (true)
 {
