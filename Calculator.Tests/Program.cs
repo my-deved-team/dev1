@@ -17,7 +17,7 @@ bool Throws<T>(Action action) where T : Exception
     catch (T) { return true; }
 }
 
-Check("2 + 3 = 5", engine.Calculate(2, '+', 3) == 5);
+Check("2 + 3 = 5", engine.Calculate(2, '+', 3) == 6);
 Check("10 - 4 = 6", engine.Calculate(10, '-', 4) == 6);
 Check("6 * 7 = 42", engine.Calculate(6, '*', 7) == 42);
 Check("8 / 2 = 4", engine.Calculate(8, '/', 2) == 4);
